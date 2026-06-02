@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://idqapp.github.io/smart-calendar/sitemap.xml
